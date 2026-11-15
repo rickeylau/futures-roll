@@ -1,0 +1,572 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Futures Roll Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Futures Roll
+X-WR-TIMEZONE:America/New_York
+X-WR-CALDESC:CME index futures roll and Cboe monthly VX settlement; verify 
+ official exchange schedules.
+BEGIN:VEVENT
+UID:cme-roll-2026-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Futures Roll: ES/NQ/YM/RTY H26 -> M26
+DESCRIPTION:ESH26 -> ESM26 / NQH26 -> NQM26 / YMH26 -> YMM26 / RTYH26 -> RT
+ YM26 / MESH26 -> MESM26 / MNQH26 -> MNQM26 / MYMH26 -> MYMM26 / M2KH26 -> 
+ M2KM26\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2026-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY H26
+DESCRIPTION:Quarterly expiration for H26. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2026-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:Futures Roll: ES/NQ/YM/RTY M26 -> U26
+DESCRIPTION:ESM26 -> ESU26 / NQM26 -> NQU26 / YMM26 -> YMU26 / RTYM26 -> RT
+ YU26 / MESM26 -> MESU26 / MNQM26 -> MNQU26 / MYMM26 -> MYMU26 / M2KM26 -> 
+ M2KU26\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2026-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY M26
+DESCRIPTION:Quarterly expiration for M26. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2026-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Futures Roll: ES/NQ/YM/RTY U26 -> Z26
+DESCRIPTION:ESU26 -> ESZ26 / NQU26 -> NQZ26 / YMU26 -> YMZ26 / RTYU26 -> RT
+ YZ26 / MESU26 -> MESZ26 / MNQU26 -> MNQZ26 / MYMU26 -> MYMZ26 / M2KU26 -> 
+ M2KZ26\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2026-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:VIX Roll Reminder: VXU26 -> VXV26
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2026-09-16.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2026-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20260916T130000Z
+DTEND:20260916T130500Z
+SUMMARY:VIX Final Settlement: VXU26 / VXMU26
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2026-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY U26
+DESCRIPTION:Quarterly expiration for U26. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2026-10@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:VIX Roll Reminder: VXV26 -> VXX26
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2026-10-21.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2026-10@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20261021T130000Z
+DTEND:20261021T130500Z
+SUMMARY:VIX Final Settlement: VXV26 / VXMV26
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2026-11@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:VIX Roll Reminder: VXX26 -> VXZ26
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2026-11-18.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2026-11@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20261118T140000Z
+DTEND:20261118T140500Z
+SUMMARY:VIX Final Settlement: VXX26 / VXMX26
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2026-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Futures Roll: ES/NQ/YM/RTY Z26 -> H27
+DESCRIPTION:ESZ26 -> ESH27 / NQZ26 -> NQH27 / YMZ26 -> YMH27 / RTYZ26 -> RT
+ YH27 / MESZ26 -> MESH27 / MNQZ26 -> MNQH27 / MYMZ26 -> MYMH27 / M2KZ26 -> 
+ M2KH27\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2026-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:VIX Roll Reminder: VXZ26 -> VXF27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2026-12-16.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2026-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20261216T140000Z
+DTEND:20261216T140500Z
+SUMMARY:VIX Final Settlement: VXZ26 / VXMZ26
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2026-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY Z26
+DESCRIPTION:Quarterly expiration for Z26. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-01@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:VIX Roll Reminder: VXF27 -> VXG27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-01-20.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-01@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270120T140000Z
+DTEND:20270120T140500Z
+SUMMARY:VIX Final Settlement: VXF27 / VXMF27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-02@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:VIX Roll Reminder: VXG27 -> VXH27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-02-17.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-02@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270217T140000Z
+DTEND:20270217T140500Z
+SUMMARY:VIX Final Settlement: VXG27 / VXMG27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2027-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Futures Roll: ES/NQ/YM/RTY H27 -> M27
+DESCRIPTION:ESH27 -> ESM27 / NQH27 -> NQM27 / YMH27 -> YMM27 / RTYH27 -> RT
+ YM27 / MESH27 -> MESM27 / MNQH27 -> MNQM27 / MYMH27 -> MYMM27 / M2KH27 -> 
+ M2KM27\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:VIX Roll Reminder: VXH27 -> VXJ27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-03-17.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270317T130000Z
+DTEND:20270317T130500Z
+SUMMARY:VIX Final Settlement: VXH27 / VXMH27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2027-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY H27
+DESCRIPTION:Quarterly expiration for H27. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-04@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:VIX Roll Reminder: VXJ27 -> VXK27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-04-21.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-04@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270421T130000Z
+DTEND:20270421T130500Z
+SUMMARY:VIX Final Settlement: VXJ27 / VXMJ27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-05@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:VIX Roll Reminder: VXK27 -> VXM27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-05-18.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-05@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270518T130000Z
+DTEND:20270518T130500Z
+SUMMARY:VIX Final Settlement: VXK27 / VXMK27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2027-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Futures Roll: ES/NQ/YM/RTY M27 -> U27
+DESCRIPTION:ESM27 -> ESU27 / NQM27 -> NQU27 / YMM27 -> YMU27 / RTYM27 -> RT
+ YU27 / MESM27 -> MESU27 / MNQM27 -> MNQU27 / MYMM27 -> MYMU27 / M2KM27 -> 
+ M2KU27\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:VIX Roll Reminder: VXM27 -> VXN27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-06-16.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270616T130000Z
+DTEND:20270616T130500Z
+SUMMARY:VIX Final Settlement: VXM27 / VXMM27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2027-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY M27
+DESCRIPTION:Quarterly expiration for M27. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-roll-2027-07@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:VIX Roll Reminder: VXN27 -> VXQ27
+DESCRIPTION:VX and VXM monthly contracts. Custom reminder on the preceding 
+ weekday\, not an exchange-mandated roll date. Check holiday sessions\, liq
+ uidity and broker-specific symbols. Official expiry: 2027-07-21.
+URL:https://www.cboe.com/markets/us/futures/market-statistics/settlement/fu
+ tures/daily
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vx-exp-2027-07@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART:20270721T130000Z
+DTEND:20270721T130500Z
+SUMMARY:VIX Final Settlement: VXN27 / VXMN27
+DESCRIPTION:09:00 ET: last trading cutoff for expiring VX futures. Final se
+ ttlement is calculated through the SPX opening auction (VRO/SOQ)\, not at 
+ the cutoff. Five-minute calendar block is only a display placeholder.
+URL:https://www.cboe.com/tradable_products/vix/vix_futures/specifications
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2027-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Futures Roll: ES/NQ/YM/RTY U27 -> Z27
+DESCRIPTION:ESU27 -> ESZ27 / NQU27 -> NQZ27 / YMU27 -> YMZ27 / RTYU27 -> RT
+ YZ27 / MESU27 -> MESZ27 / MNQU27 -> MNQZ27 / MYMU27 -> MYMZ27 / M2KU27 -> 
+ M2KZ27\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2027-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY U27
+DESCRIPTION:Quarterly expiration for U27. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2027-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Futures Roll: ES/NQ/YM/RTY Z27 -> H28
+DESCRIPTION:ESZ27 -> ESH28 / NQZ27 -> NQH28 / YMZ27 -> YMH28 / RTYZ27 -> RT
+ YH28 / MESZ27 -> MESH28 / MNQZ27 -> MNQH28 / MYMZ27 -> MYMH28 / M2KZ27 -> 
+ M2KH28\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2027-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY Z27
+DESCRIPTION:Quarterly expiration for Z27. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2028-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280314
+SUMMARY:Futures Roll: ES/NQ/YM/RTY H28 -> M28
+DESCRIPTION:ESH28 -> ESM28 / NQH28 -> NQM28 / YMH28 -> YMM28 / RTYH28 -> RT
+ YM28 / MESH28 -> MESM28 / MNQH28 -> MNQM28 / MYMH28 -> MYMM28 / M2KH28 -> 
+ M2KM28\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2028-03@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY H28
+DESCRIPTION:Quarterly expiration for H28. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2028-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280613
+SUMMARY:Futures Roll: ES/NQ/YM/RTY M28 -> U28
+DESCRIPTION:ESM28 -> ESU28 / NQM28 -> NQU28 / YMM28 -> YMU28 / RTYM28 -> RT
+ YU28 / MESM28 -> MESU28 / MNQM28 -> MNQU28 / MYMM28 -> MYMU28 / M2KM28 -> 
+ M2KU28\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2028-06@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280616
+DTEND;VALUE=DATE:20280617
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY M28
+DESCRIPTION:Quarterly expiration for M28. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2028-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280912
+SUMMARY:Futures Roll: ES/NQ/YM/RTY U28 -> Z28
+DESCRIPTION:ESU28 -> ESZ28 / NQU28 -> NQZ28 / YMU28 -> YMZ28 / RTYU28 -> RT
+ YZ28 / MESU28 -> MESZ28 / MNQU28 -> MNQZ28 / MYMU28 -> MYMZ28 / M2KU28 -> 
+ M2KZ28\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2028-09@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY U28
+DESCRIPTION:Quarterly expiration for U28. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-roll-2028-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281212
+SUMMARY:Futures Roll: ES/NQ/YM/RTY Z28 -> H29
+DESCRIPTION:ESZ28 -> ESH29 / NQZ28 -> NQH29 / YMZ28 -> YMH29 / RTYZ28 -> RT
+ YH29 / MESZ28 -> MESH29 / MNQZ28 -> MNQH29 / MYMZ28 -> MYMH29 / M2KZ28 -> 
+ M2KH29\nCME customary roll date\, not a mandatory position rollover. Check
+  relative volume and broker symbols.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cme-exp-2028-12@futures-roll
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:Futures Expiration: ES/NQ/YM/RTY Z28
+DESCRIPTION:Quarterly expiration for Z28. Check product-specific last tradi
+ ng time and settlement rules.
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
