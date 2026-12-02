@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:15:30+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/futures-roll/main/futures-roll.ics",
+  "sha256": "051cd0740b331cab682c0bb8c5f1799cd925cbba30eaa49780f0c8cf5c5819dc",
+  "event_count": 56,
+  "unique_uid_count": 56,
+  "events_today_or_later": 36,
+  "first_event_date": "2025-03-17",
+  "last_event_date": "2028-12-15",
+  "status": "ok",
+  "warnings": []
+}
